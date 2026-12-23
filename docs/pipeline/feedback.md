@@ -1,15 +1,12 @@
-# For User Feedback Loop:
+Hardware Setup
 
-## Haptics:
-- We will use small haptic coin motors, like Ru. 100 for 5, ill get many, since they may get fried, already have one for preliminary testing, 
-- We will have 3 in design, maybe 2, one on each side, and maybe one in front. 
-- We will just be connected to digital pins, so high or low, since low power draw
-- We will have 3 alarms:
-  - One side single buzz for obstacle
-  - One side double buzz for turn this side
-  - One side triple buzz for obstacle close
-  - All side buzzing for stop
-- Connected to M5- stack
+• Components: Small active piezo buzzers (approx. ₹20 each / ₹100 for 5). I will buy extras for spares and testing (one is already on hand for preliminary tests).
+• Layout: 2 or 3 buzzers—one on each side (left/right) for directional cues, with an optional center/front buzzer.
+• Wiring & Control: Connected directly to the digital GPIO pins on the Vicharak Shrike-Lite. Since active buzzers have a built-in oscillator, they only need simple HIGH/LOW digital signals and draw very little current.
 
-## Audio:
-- We will use 
+Audio Alert Patterns
+
+• Obstacle detected (side): Single short beep on the corresponding side buzzer.
+• Turn cue (direction): Double beep on the side the user needs to turn toward.
+• Obstacle close (urgent): Triple rapid beep on the affected side.
+• Stop: Continuous tone across all buzzers simultaneously.

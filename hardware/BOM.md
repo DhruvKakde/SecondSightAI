@@ -7,7 +7,6 @@ This is the bill of materials required for the project:
 * VL53L0X Time-of-Flight (ToF) Distance Sensor – High-accuracy forward obstacle detection.
 * HC-SR04 Ultrasonic Distance Sensors (×2) – Left and right obstacle detection for wider environmental coverage.
 * u-blox NEO-6M GPS Module – Outdoor positioning and waypoint-based navigation.
-* Coin Vibration Motors (ERM, 3 V, ×2) – Directional haptic feedback for obstacle and navigation alerts.
 * Mini Speaker / Piezo Buzzer – Audio prompts and warning notifications.
 * 3.7 V LiPo Battery (2000–2500 mAh) – Portable power supply.
 * TP4056 LiPo Charging Module with Protection – USB battery charging and protection.
